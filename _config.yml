@@ -284,6 +284,8 @@ jekyll-minifier:
   exclude:
     - "robots.txt"
     - "assets/js/search/*.js"
+    # The timeline uses modern syntax that the legacy Uglifier cannot parse.
+    - "assets/js/publications-timeline.js"
     # Quarto ships browser-ready assets that the legacy Uglifier cannot parse.
     - "essays/sqa-granularity/index.html"
     - "essays/sqa-granularity/academic.css"

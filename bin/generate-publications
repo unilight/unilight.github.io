@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+# Regenerate the Jekyll include and page-only assets after editing the bibliography or _data/publications_extra.json.
+# Pass the sracc-taishi checkout as the first argument if it is not beside this repository.
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+sracc=${1:-"$root/../sracc-taishi"}
+if [ ! -f "$sracc/src/index.js" ]; then
+  printf 'Provide the path to the sracc-taishi checkout.\n' >&2
+  exit 1
+fi
+python3 "$root/bin/publications/bibliography.py" | node "$root/bin/publications/render.mjs" "$sracc"

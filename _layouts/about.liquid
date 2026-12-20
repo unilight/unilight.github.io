@@ -1,21 +1,19 @@
 ---
 layout: default
 ---
-<div class="post">
-  {% unless page.hide_about_header %}
-    <header class="post-header">
-      <h1 class="post-title">
-        {% if site.title == 'blank' %}
-          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-          {{ site.last_name }}
-        {% else %}
-          {{ site.title }}
-        {% endif %}
-      </h1>
-      <p class="desc">{{ page.subtitle }}</p>
-    </header>
-  {% endunless %}
-
+<div class="post" data-about-page>
+  <div class="mb-3">{% include language-switch.html %}</div>
+  <header class="post-header" data-about-content="en" lang="en">
+    <h1 class="post-title">
+      {% if site.title == 'blank' %}
+        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+        {{ site.last_name }}
+      {% else %}
+        {{ site.title }}
+      {% endif %}
+    </h1>
+    <p class="desc">{{ page.subtitle }}</p>
+  </header>
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
@@ -35,17 +33,25 @@ layout: default
           %}
         {% endif %}
         {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
+          <div class="more-info">
+            <div data-about-content="en" lang="en">{{ page.profile.more_info }}</div>
+            <div data-about-content="ja" lang="ja" hidden>{{ page.profile.more_info_ja }}</div>
+          </div>
         {% endif %}
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix" data-about-content="en" lang="en">{{ content }}</div>
+    {% capture about_ja %}{% include about-ja.md %}{% endcapture %}
+    <div class="clearfix" data-about-content="ja" lang="ja" hidden>{{ about_ja | markdownify }}</div>
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">
+          <span data-about-content="en" lang="en">news</span>
+          <span data-about-content="ja" lang="ja" hidden>お知らせ</span>
+        </a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -53,7 +59,10 @@ layout: default
     <!-- Latest posts -->
     {% if site.latest_posts.enabled %}
       <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">
+          <span data-about-content="en" lang="en">latest posts</span>
+          <span data-about-content="ja" lang="ja" hidden>最新の投稿</span>
+        </a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
@@ -61,7 +70,10 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">
+          <span data-about-content="en" lang="en">selected publications</span>
+          <span data-about-content="ja" lang="ja" hidden>主要論文</span>
+        </a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
@@ -80,3 +92,4 @@ layout: default
     {% endif %}
   </article>
 </div>
+<script defer src="{{ '/assets/js/about-language.js' | relative_url | bust_file_cache }}"></script>

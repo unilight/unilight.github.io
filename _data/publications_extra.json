@@ -1,0 +1,1601 @@
+{
+  "papers": [
+    {
+      "year": 2026,
+      "kind": "journal",
+      "title": "Advancing electrolaryngeal speech enhancement through speech–text representation learning",
+      "authors": "D. Ma, J. Mi, F. Li, L. P. Violeta, J. He, W.-C. Huang, K. Kobayashi, T. Toda",
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "firstAuthor": false,
+      "month": 8,
+      "url": "https://doi.org/10.1109/TBME.2026.3694703",
+      "id": "cv-1",
+      "href": "#cv-1"
+    },
+    {
+      "year": 2026,
+      "kind": "journal",
+      "title": "Severity-Controllable Pathological Text-to-Speech Synthesis for Clinical Applications",
+      "authors": "B. M. Halpern, W.-C. Huang, L. P. Violeta, T. Toda",
+      "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.1109/TNSRE.2026.3651761",
+      "id": "cv-3",
+      "href": "#cv-3"
+    },
+    {
+      "year": 2025,
+      "kind": "journal",
+      "title": "Music similarity representation learning focusing on individual instruments with source separation and human preference",
+      "authors": "T. Imamura, Y. Hashizume, W.-C. Huang, T. Toda",
+      "venue": "APSIPA Transactions on Signal and Information Processing",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1561/116.20250016",
+      "id": "cv-4",
+      "href": "#cv-4"
+    },
+    {
+      "year": 2025,
+      "kind": "journal",
+      "title": "Resolving Domain Mismatches in Electrolaryngeal Speech Enhancement With Linguistic Intermediates",
+      "authors": "L. P. Violeta, W.-C. Huang, D. Ma, R. Yamamoto, K. Kobayashi, T. Toda",
+      "venue": "IEEE Journal of Selected Topics in Signal Processing",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://ieeexplore.ieee.org/abstract/document/11059307",
+      "id": "cv-5",
+      "href": "#cv-5"
+    },
+    {
+      "year": 2024,
+      "kind": "journal",
+      "title": "Pretraining and Adaptation Techniques for Electrolaryngeal Speech Recognition",
+      "authors": "L. P. Violeta, D. Ma, W.-C. Huang, T. Toda",
+      "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.1109/TASLP.2024.3402557",
+      "id": "cv-8",
+      "href": "#cv-8"
+    },
+    {
+      "year": 2024,
+      "kind": "journal",
+      "title": "A large-scale evaluation of speech foundation models",
+      "authors": "S.-W. Yang, H.-J. Chang, Z. Huang, A. T. Liu, C.-I. Lai, H. Wu, J. Shi, X. Chang, H.-S. Tsai, W.-C. Huang, T.-H. Feng, P.-H. Chi, Y. Y. Lin, Y.-S. Chuang, T.-H. Huang, W.-C. Tseng, K. Lakhotia, S.-W. Li, A. Mohamed, S. Watanabe, H.-Y. Lee",
+      "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.1109/TASLP.2024.3389631",
+      "id": "cv-9",
+      "href": "#cv-9"
+    },
+    {
+      "year": 2020,
+      "kind": "journal",
+      "title": "Asvspoof 2019: A large-scale public database of synthetized, converted and replayed speech",
+      "authors": "X. Wang, J. Yamagishi, M. Todisco, H. Delgado, A. Nautsch, N. Evans, M. Sahidullah, V. Vestman, T. Kinnunen, K. A. Lee, L. Juvela, P. Alku, Y.-H. Peng, H.-T. Hwang, Y. Tsao, H.-M. Wang, S. L. Maguer, M. Becker, F. Henderson, R. Clark, Y. Zhang, Q. Wang, Y. Jia, K. Onuma, K. Mushika, T. Kaneda, Y. Jiang, L.-J. Liu, Y.-C. Wu, W.-C. Huang, T. Toda, K. Tanaka, H. Kameoka, I. Steiner, D. Matrouf, J.-F. Bonastre, A. Govender, S. Ronanki, J.-X. Zhang, Z.-H. Ling",
+      "venue": "Computer Speech & Language",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0885230820300474",
+      "id": "cv-13",
+      "href": "#cv-13"
+    },
+    {
+      "year": 2026,
+      "kind": "conference",
+      "title": "MOS-Bias: From Hidden Gender Bias to Gender-Aware Speech Quality Assessment",
+      "authors": "W. Ren, Y.-C. Lin, W.-C. Huang, E. Cooper, R. Zezario, H.-M. Wang, H.-y. Lee, Y. Tsao",
+      "venue": "Proc. Interspeech",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.21437/Interspeech.2026-67",
+      "id": "cv-15",
+      "href": "#cv-15"
+    },
+    {
+      "year": 2026,
+      "kind": "conference",
+      "title": "The Singing Voice Conversion Challenge 2025: From Singer Identity Conversion to Singing Style Conversion",
+      "authors": "L. P. Violeta, X. Zhang, J. Shi, Y. Yasuda, W.-C. Huang, Z. Wu, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2509.15629",
+      "id": "cv-16",
+      "href": "#cv-16"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Highratemos: Sampling-rate aware modeling for speech quality assessment",
+      "authors": "W. Ren, Y.-C. Lin, W.-C. Huang, R. E. Zezario, S.-W. Fu, S.-F. Huang, E. Cooper, H. Wu, H.-Y. Wei, H.-M. Wang, et al.",
+      "venue": "Proc. ASRU",
+      "firstAuthor": false,
+      "month": 12,
+      "url": "https://doi.org/10.1109/ASRU65441.2025.11434689",
+      "id": "cv-18",
+      "href": "#cv-18"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Versa-v2: A modular and scalable toolkit for speech and audio evaluation with expanded metrics, visualization, and llm integration",
+      "authors": "J. Shi, B.-H. Su, S. Bharadwaj, Y. Zhao, S.-H. Wang, J. Han, H. Wang, W. Wang, W. Feng, Y. Tang, N. Topaloglu, S. Arora, J. Tian, W. Chen, H.-j. Shim, W. Zhang, W.-C. Huang, S. Watanabe",
+      "venue": "Proc. ASRU",
+      "firstAuthor": false,
+      "month": 12,
+      "url": "https://doi.org/10.1109/ASRU65441.2025.11434734",
+      "id": "cv-19",
+      "href": "#cv-19"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Advancing speech quality assessment through scientific challenges and open-source activities",
+      "authors": "W.-C. Huang",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": true,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249197",
+      "id": "cv-20",
+      "href": "#cv-20"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "An evaluation of supervised virtual microphone estimators in reverberant sound fields",
+      "authors": "K. Hattori, W.-C. Huang, K. Takeda, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249347",
+      "id": "cv-21",
+      "href": "#cv-21"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Estimating speaker’s seating position from monaural speech in a simulated vehicle interior sound field",
+      "authors": "M. Kaneko, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249106",
+      "id": "cv-22",
+      "href": "#cv-22"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Adjusting bias in anomaly scores via variance minimization for domain-generalized discriminative anomalous sound detection",
+      "authors": "M. Matsumoto, T. Fujimura, W.-C. Huang, T. Toda",
+      "venue": "Proc. DCASE",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://dcase.community/documents/workshop2025/proceedings/DCASE2025Workshop_Matsumoto_12.pdf",
+      "id": "cv-23",
+      "href": "#cv-23"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Designing a music difficulty measure for controllable automatic piano rearrangement",
+      "authors": "H. Miyaji, K. Sawada, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249163",
+      "id": "cv-24",
+      "href": "#cv-24"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Disfluency disentanglement enhancement in spoken-text-style transfer for spontaneous speech synthesis",
+      "authors": "Y. Nakata, D. Yoshioka, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11248977",
+      "id": "cv-25",
+      "href": "#cv-25"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Hierarchical symbolic music generation with variational autoencoder-based bar-wise feature sequences",
+      "authors": "K. Sawada, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": 10,
+      "url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249414",
+      "id": "cv-26",
+      "href": "#cv-26"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Vae-sifigan: Source-filter hifi-gan based on variational autoencoder representations with enhanced pitch controllability",
+      "authors": "K. Ogita, R. Yoneyama, W.-C. Huang, T. Toda",
+      "venue": "Proc. EUSIPCO",
+      "firstAuthor": false,
+      "month": 9,
+      "url": "https://doi.org/10.23919/EUSIPCO63237.2025.11226579",
+      "id": "cv-27",
+      "href": "#cv-27"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Serenade: A singing style conversion framework based on audio infilling",
+      "authors": "L. P. Violeta, W.-C. Huang, T. Toda",
+      "venue": "Proc. EUSIPCO",
+      "firstAuthor": false,
+      "month": 9,
+      "url": "https://doi.org/10.23919/EUSIPCO63237.2025.11226227",
+      "id": "cv-28",
+      "href": "#cv-28"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Investigating factors related to the naturalness of synthesized unison singing",
+      "authors": "K. Nishizawa, R. Yamamoto, W.-C. Huang, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://ieeexplore.ieee.org/abstract/document/10889744",
+      "id": "cv-30",
+      "href": "#cv-30"
+    },
+    {
+      "year": 2025,
+      "kind": "conference",
+      "title": "Mitigating Language Mismatch in SSL-Based Speaker Anonymization",
+      "authors": "Z. Zhang, W.-C. Huang, X. Wang, X. Miao, J. Yamagishi",
+      "venue": "Interspeech 2025",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.21437/Interspeech.2025-1469",
+      "id": "cv-31",
+      "href": "#cv-31"
+    },
+    {
+      "year": 2024,
+      "kind": "conference",
+      "title": "Quantifying the Effect of Speech Pathology on Automatic and Human Speaker Verification",
+      "authors": "B. M. Halpern, T. Tienkamp, W.-C. Huang, L. P. Violeta, T. Rebernik, S. de Visscher, M. Witjes, M. Wieling, D. Abur, T. Toda",
+      "venue": "Proc. Interspeech",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.21437/Interspeech.2024-1400",
+      "id": "cv-33",
+      "href": "#cv-33"
+    },
+    {
+      "year": 2024,
+      "kind": "conference",
+      "title": "Electrolaryngeal Speech Intelligibility Enhancement through Robust Linguistic Encoders",
+      "authors": "L. P. Violeta, W.-C. Huang, D. Ma, R. Yamamoto, K. Kobayashi, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.1109/ICASSP48485.2024.10447197",
+      "id": "cv-34",
+      "href": "#cv-34"
+    },
+    {
+      "year": 2023,
+      "kind": "conference",
+      "title": "Improving Severity Preservation of Healthy-to-pathological Voice Conversion with Global Style Tokens",
+      "authors": "B. Halpern, W.-C. Huang, L. Violeta, R. van Son, T. Toda",
+      "venue": "Proc. ASRU",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2310.02570",
+      "id": "cv-39",
+      "href": "#cv-39"
+    },
+    {
+      "year": 2023,
+      "kind": "conference",
+      "title": "Intermediate Fine-Tuning Using Imperfect Synthetic Speech for Improving Electrolaryngeal Speech Recognition",
+      "authors": "L. P. Violeta, D. Ma, W.-C. Huang, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2211.01079",
+      "id": "cv-40",
+      "href": "#cv-40"
+    },
+    {
+      "year": 2023,
+      "kind": "conference",
+      "title": "A comparative study of voice conversion models with large-scale speech and singing data: the T13 systems for the Singing Voice Conversion Challenge 2023",
+      "authors": "R. Yamamoto, R. Yoneyama, L. Violeta, W.-C. Huang, T. Toda",
+      "venue": "Proc. ASRU",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2310.05203",
+      "id": "cv-41",
+      "href": "#cv-41"
+    },
+    {
+      "year": 2022,
+      "kind": "conference",
+      "title": "Generalization ability of MOS prediction networks",
+      "authors": "E. Cooper, W.-C. Huang, T. Toda, J. Yamagishi",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2110.02635",
+      "id": "cv-47",
+      "href": "#cv-47"
+    },
+    {
+      "year": 2022,
+      "kind": "conference",
+      "title": "SUPERB-SG: Enhanced Speech processing Universal PERformance Benchmark for Semantic and Generative Capabilities",
+      "authors": "H.-S. Tsai, H.-J. Chang, W.-C. Huang, Z. Huang, K. Lakhotia, S.-w. Yang, S. Dong, A. Liu, C.-I. Lai, J. Shi, et al.",
+      "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://aclanthology.org/2022.acl-long.580/",
+      "id": "cv-48",
+      "href": "#cv-48"
+    },
+    {
+      "year": 2022,
+      "kind": "conference",
+      "title": "Investigating Self-supervised Pretraining Frameworks for Pathological Speech Recognition",
+      "authors": "L. P. Violeta, W.-C. Huang, T. Toda",
+      "venue": "Proc. Interspeech",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2203.15431",
+      "id": "cv-49",
+      "href": "#cv-49"
+    },
+    {
+      "year": 2022,
+      "kind": "conference",
+      "title": "Direct Noisy Speech Modeling for Noisy-to-noisy Voice Conversion",
+      "authors": "C. Xie, Y.-C. Wu, P. L. Tobing, W.-C. Huang, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2111.07116",
+      "id": "cv-50",
+      "href": "#cv-50"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Ema2s: An end-to-end multimodal articulatory-to-speech system",
+      "authors": "Y.-W. Chen, K.-H. Hung, S.-Y. Chuang, J. Sherman, W.-C. Huang, X. Lu, Y. Tsao",
+      "venue": "Proc. IEEE International Symposium on Circuits and Systems (ISCAS)",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2102.03786",
+      "id": "cv-55",
+      "href": "#cv-55"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Non-autoregressive sequence-to-sequence voice conversion",
+      "authors": "T. Hayashi, W.-C. Huang, K. Kobayashi, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://ieeexplore.ieee.org/document/9413973",
+      "id": "cv-56",
+      "href": "#cv-56"
+    },
+    {
+      "year": 2021,
+      "kind": "journal",
+      "title": "Many-to-many voice transformer network",
+      "authors": "H. Kameoka, W.-C. Huang, K. Tanaka, T. Kaneko, N. Hojo, T. Toda",
+      "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2005.08445",
+      "id": "cv-57",
+      "href": "#cv-57"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "CRANK: an Open-Source Software for Nonparallel Voice Conversion based on Vetor-Quantized Variational Autoencoder",
+      "authors": "K. Kobayashi, W.-C. Huang, Y.-C. Wu, P. L. Tobing, T. Hayashi, T. Toda",
+      "venue": "Proc. ICASSP",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://ieeexplore.ieee.org/document/9413959",
+      "id": "cv-58",
+      "href": "#cv-58"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Investigation of Text-to-speech-based Synthetic Parallel Data for Sequence-to-sequence Non-parallel Voice Conversion",
+      "authors": "D. Ma, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://www.apsipa.org/proceedings/2021/pdfs/0000870.pdf",
+      "id": "cv-59",
+      "href": "#cv-59"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Relational Data Selection for Data Augmentation of Speaker-dependent Multi-band MelGAN Vocoder",
+      "authors": "Y.-C. Wu, C.-H. Hu, H.-S. Lee, Y.-H. Peng, W.-C. Huang, Y. Tsao, H.-M. Wang, T. Toda",
+      "venue": "Proc. Interspeech",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2106.05629",
+      "id": "cv-60",
+      "href": "#cv-60"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Noisy-to-noisy Voice Conversion Framework with Denoising Model",
+      "authors": "C. Xie, Y.-C. Wu, P. L. Tobing, W.-C. Huang, T. Toda",
+      "venue": "Proc. APSIPA ASC",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://arxiv.org/abs/2109.10608",
+      "id": "cv-61",
+      "href": "#cv-61"
+    },
+    {
+      "year": 2021,
+      "kind": "conference",
+      "title": "Mandarin Electrolaryngeal Speech Voice Conversion with Sequence-to-Sequence Modeling",
+      "authors": "M.-C. Yen, W.-C. Huang, K. Kobayashi, Y.-H. Peng, S.-W. Tsai, Y. Tsao, T. Toda, J.-S. Jang, H.-M. Wang",
+      "venue": "Proc. ASRU",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://doi.org/10.1109/ASRU51503.2021.9687908",
+      "id": "cv-63",
+      "href": "#cv-63"
+    },
+    {
+      "year": 2019,
+      "kind": "conference",
+      "title": "MOSNet: Deep Learning based Objective Assessment for Voice Conversion",
+      "authors": "C.-C. Lo, S.-W. Fu, W.-C. Huang, X. Wang, J. Yamagishi, Y. Tsao, H.-M. Wang",
+      "venue": "Proc. Interspeech",
+      "firstAuthor": false,
+      "month": null,
+      "url": "https://www.isca-archive.org/interspeech_2019/lo19_interspeech.html",
+      "id": "cv-72",
+      "href": "#cv-72"
+    }
+  ],
+  "records": [
+    {
+      "id": "sps-best-paper",
+      "type": "award",
+      "date": "2022-12",
+      "publication_id": "9314100",
+      "title": {
+        "en": "IEEE Signal Processing Society Japan Student Best Paper Award",
+        "ja": "IEEE Signal Processing Society Japan 最優秀学生論文賞"
+      },
+      "url": "https://ieeexplore.ieee.org/document/9314100"
+    },
+    {
+      "id": "ieice-speech-award",
+      "type": "award",
+      "date": "2026-06",
+      "title": {
+        "en": "IEICE ISS Young Researcher's Award in Speech Field",
+        "ja": "音声研究会研究奨励賞"
+      },
+      "url": "https://www.ieice.org/iss/sp/jpn/special/sp-prize.html",
+      "venue": {
+        "en": "Awarded for the presentation on JATTS",
+        "ja": "JATTS に関する発表で受賞"
+      },
+      "publication_id": "domestic-fy2025-workshop-08"
+    },
+    {
+      "id": "spslp-2024",
+      "type": "presentation",
+      "date": "2024-10-25",
+      "title": {
+        "ja": "深層学習に基づく音声変換の進展と展望"
+      },
+      "label": {
+        "en": "Advances in deep-learning-based voice conversion"
+      },
+      "venue": {
+        "en": "SP/IPSJ-SLP · Invited talk",
+        "ja": "SP/SLP・招待講演"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Slides",
+            "ja": "スライド"
+          },
+          "url": "https://unilight.github.io/assets/others/20241025-spslp.pptx"
+        }
+      ]
+    },
+    {
+      "id": "jsps-dc1",
+      "type": "grant",
+      "start_date": "2021-04",
+      "end_date": "2024-03",
+      "title": {
+        "ja": "多元信号を用いたリアルタイム低遅延音声変換による音声コミュニケーション拡張",
+        "en": "Augmented speech communication using multi-modal signals with real-time, low-latency voice conversion"
+      },
+      "label": {
+        "en": "JSPS Research Fellowship for Young Scientists (DC1)",
+        "ja": "学振特別研究員DC1"
+      },
+      "short_label": {
+        "en": "DC1",
+        "ja": "DC1"
+      },
+      "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22KJ1519/",
+      "funding_role": "principal",
+      "budget": {
+        "total": {
+          "direct": 2200000
+        },
+        "years": [
+          {
+            "year": 2021,
+            "direct": 800000
+          },
+          {
+            "year": 2022,
+            "direct": 700000
+          },
+          {
+            "year": 2023,
+            "direct": 700000
+          }
+        ]
+      },
+      "venue": {
+        "en": "Grant-in-Aid for JSPS Fellows (DC1)",
+        "ja": "学振特別研究員DC1（特別研究員奨励費）"
+      }
+    },
+    {
+      "id": "kakenhi-26k21309",
+      "type": "grant",
+      "start_date": "2026-04",
+      "end_date": "2029-03",
+      "title": {
+        "ja": "プライバシー保護と創造性を両立する音声合成の新たな設計枠組みに関する研究",
+        "en": "Research on a Novel Speech Synthesis Paradigm Balancing Creativity Design and Privacy Protection"
+      },
+      "label": {
+        "en": "JSPS KAKENHI Early-Career Scientists",
+        "ja": "科研費 若手研究"
+      },
+      "short_label": {
+        "en": "KAKENHI",
+        "ja": "若手研究"
+      },
+      "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K21309/",
+      "venue": {
+        "en": "KAKENHI Early-Career Scientists · Principal investigator",
+        "ja": "科研費 若手研究・代表"
+      },
+      "funding_role": "principal",
+      "budget": {
+        "total": {
+          "direct": 3100000,
+          "indirect": 930000
+        },
+        "years": [
+          {
+            "year": 2026,
+            "direct": 700000,
+            "indirect": 210000
+          },
+          {
+            "year": 2027,
+            "direct": 1200000,
+            "indirect": 360000
+          },
+          {
+            "year": 2028,
+            "direct": 1200000,
+            "indirect": 360000
+          }
+        ]
+      }
+    },
+    {
+      "id": "nagoya-ap",
+      "type": "career",
+      "start_date": "2024-04",
+      "current": true,
+      "title": {
+        "en": "Assistant Professor, Nagoya University",
+        "ja": "名古屋大学 大学院情報学研究科 助教"
+      },
+      "short_label": {
+        "en": "Nagoya U.",
+        "ja": "名大・助教"
+      },
+      "employment": "full-time"
+    },
+    {
+      "id": "isclp-best-paper",
+      "type": "award",
+      "title": {
+        "en": "ISCSLP Best Student Paper Award",
+        "ja": "ISCSLP 最優秀学生論文賞"
+      },
+      "publication_id": "CDVAE",
+      "date": "2018-11",
+      "url": "https://unilight.github.io/about_jp/"
+    },
+    {
+      "id": "apsipa-best-paper",
+      "type": "award",
+      "title": {
+        "en": "APSIPA ASC Best Paper Award",
+        "ja": "APSIPA ASC 最優秀論文賞"
+      },
+      "date": "2021-12",
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2021.html",
+      "publication_id": "cv-59"
+    },
+    {
+      "id": "nagoya-student-award",
+      "type": "award",
+      "title": {
+        "en": "Nagoya University Outstanding Graduate Student Award",
+        "ja": "名古屋大学 学術奨励賞"
+      },
+      "date": "2023-06",
+      "url": "https://unilight.github.io/about_jp/"
+    },
+    {
+      "id": "google-grant",
+      "type": "grant",
+      "title": {
+        "en": "Google Research Grant",
+        "ja": "Google Research Grant"
+      },
+      "date": "2024-09",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "Google",
+        "ja": "Google"
+      },
+      "venue": {
+        "en": "Unrestricted research gift · USD 30,000",
+        "ja": "研究寄付金・30,000米ドル"
+      },
+      "funding_role": "principal"
+    },
+    {
+      "id": "audiobox-grant",
+      "type": "grant",
+      "title": {
+        "en": "Audiobox Responsible Generation Grant",
+        "ja": "Audiobox Responsible Generation Grant"
+      },
+      "date": "2024-11",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "Meta",
+        "ja": "Meta"
+      },
+      "venue": {
+        "en": "Meta unrestricted research gift · USD 50,000",
+        "ja": "Meta 研究寄付金・50,000米ドル"
+      },
+      "funding_role": "principal"
+    },
+    {
+      "id": "jsps-25k00143",
+      "type": "grant",
+      "title": {
+        "en": "Universal, explainable and extensible automatic evaluation of synthesized speech",
+        "ja": "Universal, explainable and extensible automatic evaluation of synthesized speech"
+      },
+      "start_date": "2025-04",
+      "end_date": "2029-03",
+      "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K00143/",
+      "short_label": {
+        "en": "KAKENHI B",
+        "ja": "基盤B"
+      },
+      "venue": {
+        "en": "KAKENHI B · Co-investigator · PI: Erica Cooper (NICT)",
+        "ja": "科研費 基盤研究（B）・分担・代表：Erica Cooper（NICT）"
+      },
+      "funding_role": "co-investigator",
+      "budget": {
+        "total": {
+          "direct": 14400000,
+          "indirect": 4320000
+        },
+        "years": [
+          {
+            "year": 2025,
+            "direct": 3600000,
+            "indirect": 1080000
+          },
+          {
+            "year": 2026,
+            "direct": 3600000,
+            "indirect": 1080000
+          },
+          {
+            "year": 2027,
+            "direct": 3600000,
+            "indirect": 1080000
+          },
+          {
+            "year": 2028,
+            "direct": 3600000,
+            "indirect": 1080000
+          }
+        ]
+      }
+    },
+    {
+      "id": "jsps-26h02530",
+      "type": "grant",
+      "title": {
+        "en": "Speech Media Generation Balancing Reliability and Controllability and its International Research Activities",
+        "ja": "信頼性と制御性を備えた音声メディア生成技術の構築および国際的研究活動の展開"
+      },
+      "start_date": "2026-04",
+      "end_date": "2030-03",
+      "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26H02530/",
+      "short_label": {
+        "en": "KAKENHI A",
+        "ja": "基盤A"
+      },
+      "venue": {
+        "en": "KAKENHI A · Co-investigator · PI: Tomoki Toda (Nagoya University)",
+        "ja": "科研費 基盤研究（A）・分担・代表：戸田智基（名古屋大学）"
+      },
+      "funding_role": "co-investigator",
+      "budget": {
+        "total": {
+          "direct": 32200000,
+          "indirect": 9660000
+        },
+        "years": [
+          {
+            "year": 2026,
+            "direct": 9500000,
+            "indirect": 2850000
+          }
+        ]
+      }
+    },
+    {
+      "id": "academy-ra",
+      "type": "career",
+      "title": {
+        "en": "Research Assistant, Academia Sinica",
+        "ja": "中央研究院 研究アシスタント"
+      },
+      "start_date": "2017-07",
+      "end_date": "2018-06",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "AS",
+        "ja": "中研院"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "academy-ra-full-time",
+      "type": "career",
+      "title": {
+        "en": "Research Assistant, Academia Sinica",
+        "ja": "中央研究院 研究アシスタント"
+      },
+      "start_date": "2018-07",
+      "end_date": "2019-03",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "AS",
+        "ja": "中研院"
+      },
+      "employment": "full-time"
+    },
+    {
+      "id": "academy-ra-2020",
+      "type": "career",
+      "title": {
+        "en": "Research Assistant, Academia Sinica",
+        "ja": "中央研究院 研究アシスタント"
+      },
+      "start_date": "2020-08",
+      "end_date": "2021-03",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "AS",
+        "ja": "中研院"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "ntt-intern",
+      "type": "career",
+      "title": {
+        "en": "Research Intern, NTT Communication Science Laboratories",
+        "ja": "NTT コミュニケーション科学基礎研究所 リサーチインターン"
+      },
+      "start_date": "2019-08",
+      "end_date": "2019-09",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "NTT",
+        "ja": "NTT"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "meta-rl",
+      "type": "career",
+      "title": {
+        "en": "Research Intern, Meta Reality Labs",
+        "ja": "Meta Reality Labs リサーチインターン"
+      },
+      "start_date": "2021-08",
+      "end_date": "2022-02",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "Meta RL",
+        "ja": "Meta RL"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "meta-fair",
+      "type": "career",
+      "title": {
+        "en": "Research Intern, Meta AI (FAIR)",
+        "ja": "Meta AI（FAIR）リサーチインターン"
+      },
+      "start_date": "2022-05",
+      "end_date": "2022-09",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "Meta FAIR",
+        "ja": "Meta FAIR"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "google-japan",
+      "type": "career",
+      "title": {
+        "en": "Student Researcher, Google Japan",
+        "ja": "Google Japan Student Researcher"
+      },
+      "start_date": "2023-04",
+      "end_date": "2024-03",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "GDM Japan",
+        "ja": "GDM Japan"
+      },
+      "employment": "intern-part-time"
+    },
+    {
+      "id": "ntu-bs",
+      "type": "education",
+      "title": {
+        "en": "B.S. in Computer Science and Information Engineering, National Taiwan University",
+        "ja": "国立台湾大学 情報学部 学士"
+      },
+      "start_date": "2014-09",
+      "end_date": "2018-06",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "B.S",
+        "ja": "B.S"
+      }
+    },
+    {
+      "id": "nagoya-ms",
+      "type": "education",
+      "title": {
+        "en": "M.S., Graduate School of Informatics, Nagoya University",
+        "ja": "名古屋大学 大学院情報学研究科 博士前期課程"
+      },
+      "start_date": "2019-04",
+      "end_date": "2021-03",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "M.S.",
+        "ja": "M.S."
+      }
+    },
+    {
+      "id": "nagoya-phd",
+      "type": "education",
+      "title": {
+        "en": "Ph.D. in Informatics, Nagoya University",
+        "ja": "名古屋大学 大学院情報学研究科 博士後期課程"
+      },
+      "start_date": "2021-04",
+      "end_date": "2024-03",
+      "url": "https://unilight.github.io/about_jp/",
+      "short_label": {
+        "en": "Ph.D",
+        "ja": "Ph.D"
+      }
+    },
+    {
+      "id": "cmu-sqa",
+      "type": "presentation",
+      "title": {
+        "en": "An Overview of Automatic Speech Quality Assessment"
+      },
+      "date": "2026-11-11",
+      "venue": {
+        "en": "Carnegie Mellon University · Guest lecture",
+        "ja": "カーネギーメロン大学・ゲスト講義"
+      },
+      "links": [
+        {
+          "label": "slides",
+          "url": "https://unilight.github.io/assets/others/20261111-cmu-sqa.pdf"
+        }
+      ]
+    },
+    {
+      "id": "asa-asj",
+      "type": "presentation",
+      "title": {
+        "en": "Challenges in self-supervised speech representation-based voice conversion"
+      },
+      "date": "2025-12",
+      "url": "https://unilight.github.io/assets/pdf/CV-20261113.pdf",
+      "venue": {
+        "en": "ASA–ASJ Joint Meeting · Invited talk",
+        "ja": "米国音響学会・日本音響学会合同会議・招待講演"
+      }
+    },
+    {
+      "id": "apsipa-perspective",
+      "type": "presentation",
+      "title": {
+        "en": "Advancing Speech Quality Assessment Through Scientific Challenges and Open-Source Activities"
+      },
+      "date": "2025-10",
+      "venue": {
+        "en": "APSIPA ASC · Perspective talk",
+        "ja": "APSIPA ASC・パースペクティブ講演"
+      },
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2508.00317"
+        }
+      ]
+    },
+    {
+      "id": "interspeech-tutorial",
+      "type": "presentation",
+      "title": {
+        "en": "Automatic Quality Assessment for Speech and Beyond"
+      },
+      "date": "2025-08-17",
+      "venue": {
+        "en": "INTERSPEECH 2025 · Tutorial",
+        "ja": "INTERSPEECH 2025・チュートリアル"
+      },
+      "links": [
+        {
+          "label": "slides",
+          "url": "https://voicemos-challenge-2023.github.io/speech-synthesis-evaluation/IS2025_tutorial.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mila-talk",
+      "type": "presentation",
+      "title": {
+        "en": "Automatic Quality Assessment for Speech and Beyond"
+      },
+      "date": "2025-05-15",
+      "url": "https://unilight.github.io/assets/others/20250515-convai-mila-rg.pdf",
+      "venue": {
+        "en": "Mila Conversational AI Reading Group · Invited talk",
+        "ja": "Mila Conversational AI Reading Group・招待講演"
+      }
+    },
+    {
+      "id": "citi-talk",
+      "type": "presentation",
+      "title": {
+        "en": "Fundamentals, Prospectives and Challenges in Deep-learning based Voice Conversion"
+      },
+      "date": "2024-08-14",
+      "venue": {
+        "en": "CITI, Academia Sinica · Invited talk",
+        "ja": "中央研究院 CITI・招待講演"
+      },
+      "links": [
+        {
+          "label": "slides",
+          "url": "https://unilight.github.io/assets/others/20240814-citi-talk.pptx"
+        }
+      ]
+    },
+    {
+      "id": "voicepersonae",
+      "type": "presentation",
+      "title": {
+        "en": "From human ears to deep neural networks: automatic evaluation of synthetic speech and audio data"
+      },
+      "date": "2023-11",
+      "url": "https://unilight.github.io/assets/pdf/CV-20261113.pdf",
+      "venue": {
+        "en": "Joint Workshop VoicePersonae and ASVspoof",
+        "ja": "VoicePersonae・ASVspoof 合同ワークショップ"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Lab archive",
+            "ja": "研究室の発表一覧"
+          },
+          "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2023.html"
+        }
+      ]
+    },
+    {
+      "id": "spslp-2022",
+      "type": "presentation",
+      "title": {
+        "en": "The VoiceMOS Challenge 2022"
+      },
+      "date": "2022-03",
+      "venue": {
+        "en": "IPSJ-SLP/SP · Invited talk · IPSJ SIG Technical Report 2022-SLP-141, No. 1",
+        "ja": "第141回音声言語情報処理研究発表会・招待講演・情報処理研報 2022-SLP-141, No. 1"
+      },
+      "authors": "W.-C. Huang, E. Cooper, Y. Tsao, H.-M. Wang, T. Toda, J. Yamagishi",
+      "links": [
+        {
+          "label": "slides",
+          "url": "https://docs.google.com/presentation/d/1ORA2ivuYweHBLq1fQY4QbJhh5AS2SSwZ3_Vz6vN6o8Y/edit?usp=sharing"
+        },
+        {
+          "label": {
+            "en": "Workshop report (2022-SLP-141)",
+            "ja": "研究報告（2022-SLP-141）"
+          },
+          "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2021.html"
+        }
+      ]
+    },
+    {
+      "id": "domestic-fy2026-workshop-01",
+      "type": "domestic",
+      "date": "2026-06",
+      "authors": "デ ポンテス ジェフェルソン マコト, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "モジュール分離型アーキテクチャによるオーディオエフェクト設定逆推定"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2026-MUS-146, No. 8, pp. 1-6",
+        "ja": "情報処理研報, Vol. 2026-MUS-146, No. 8, pp. 1-6"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-workshop-02",
+      "type": "domestic",
+      "date": "2026-06",
+      "authors": "浪崎 恭佑, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "聴覚フィードバック音声制御に向けた体内伝導自己聴取音マスキングの調査"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2026-SLP-160, No. 44, pp. 1-6",
+        "ja": "情報処理研報, Vol. 2026-SLP-160, No. 44, pp. 1-6"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-workshop-03",
+      "type": "domestic",
+      "date": "2026-06",
+      "authors": "齋藤 佑樹, HUANG Wen-Chin, 榎本 悠久, 今井 柊平",
+      "first_author": false,
+      "title": {
+        "ja": "Human Fooling Rateテストに基づく最先端の日本語テキスト音声合成モデルの評価および分析"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2026-MUS-160, No. 60, pp. 1-5",
+        "ja": "情報処理研報, Vol. 2026-MUS-160, No. 60, pp. 1-5"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-workshop-04",
+      "type": "domestic",
+      "date": "2026-11-25",
+      "authors": "HUANG Wen-Chin, 今井 柊平, 榎本 悠久, 栗原 清, 齋藤 佑樹",
+      "first_author": true,
+      "title": {
+        "ja": "J-HARD-TTS-EVAL-v2: 高難度日本語音声合成コーパスの構築と大規模システム評価"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 126, No. 252, SP2026-30, pp. 1-6",
+        "ja": "信学技報, Vol. 126, No. 252, SP2026-30, pp. 1-6"
+      },
+      "url": "https://ken.ieice.org/ken/paper/202611259cz5/"
+    },
+    {
+      "id": "domestic-fy2026-conference-03",
+      "type": "domestic",
+      "date": "2026-09",
+      "authors": "兼子 政孝, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "モノラル音声による車内着座位置推定における音響特徴量の比較"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 2-8-8, pp. 259-260",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 2-8-8, pp. 259-260"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-conference-04",
+      "type": "domestic",
+      "date": "2026-09",
+      "authors": "HUANG Wen-Chin, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "ja": "UTMOSへの攻撃"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 1-7-5, pp. 1413-1414",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 1-7-5, pp. 1413-1414"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-conference-07",
+      "type": "domestic",
+      "date": "2026-09",
+      "authors": "石川 雄斗, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "口唇動画からの音声合成における深度情報の有効性検証"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 1-Q-63, pp. 1651-1654",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 1-Q-63, pp. 1651-1654"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2026-conference-09",
+      "type": "domestic",
+      "date": "2026-09",
+      "authors": "デ ポンテス ジェフェルソン マコト, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "モジュール分離型オーディオエフェクト設定逆推定における学習戦略"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 1-1-4, pp. 1853-1854",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 1-1-4, pp. 1853-1854"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2026.html"
+    },
+    {
+      "id": "domestic-fy2025-workshop-05",
+      "type": "domestic",
+      "date": "2025-06",
+      "authors": "宮司 光梨, 澤田 桂都, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "制御性の高いピアノ自動編曲に向けた楽曲難易度指標の設計"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2025-MUS-143, No. 8, pp. 1-7",
+        "ja": "情報処理研報, Vol. 2025-MUS-143, No. 8, pp. 1-7"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-workshop-07",
+      "type": "domestic",
+      "date": "2025-06",
+      "authors": "服部 公宏, HUANG Wen-Chin, 武田 一哉, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "多様なシミュレーション音場における教師あり仮想マイクアレイ信号推定の汎化性能評価"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 125, No. 74, SP2025-20, pp. 107-112",
+        "ja": "信学技報, Vol. 125, No. 74, SP2025-20, pp. 107-112"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-workshop-08",
+      "type": "domestic",
+      "date": "2025-06",
+      "authors": "W.-C. Huang, L.P. Violeta, T. Toda",
+      "first_author": true,
+      "title": {
+        "en": "JATTS: a comparison-oriented Japanese text-to-speech open-sourced toolkit"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 125, No. 74, SP2025-22, pp. 119-124",
+        "ja": "信学技報, Vol. 125, No. 74, SP2025-22, pp. 119-124"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-workshop-10",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "今村 剛大, 橋爪 優果, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "個別楽器音に着目した楽曲間類似度表現学習におけるテキスト表現による楽器指定"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 125, No. 369, EA2025-92, pp. 114-120",
+        "ja": "信学技報, Vol. 125, No. 369, EA2025-92, pp. 114-120"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-workshop-11",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "荻田 健一, 米山 怜於, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "大規模学習条件下および雑音環境下におけるVAE-SiFiGANの性能評価"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 125, No. 371, SP2025-77, pp. 306-311",
+        "ja": "信学技報, Vol. 125, No. 371, SP2025-77, pp. 306-311"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-04",
+      "type": "domestic",
+      "date": "2025-09",
+      "authors": "Huang Wen-Chin, Wang Hui, Liu Cheng, Wu Yi-Chiao, Tjandra Andros, Hsu Wei-Ning, Cooper Erica, Yong Qin, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "en": "The AudioMOS Challenge 2025"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 1-1-16, pp. 1167-1170",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 1-1-16, pp. 1167-1170"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-06",
+      "type": "domestic",
+      "date": "2025-11",
+      "authors": "兼子 政孝, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "模擬車内音場におけるモノラル音声を用いた話者の着座位置推定"
+      },
+      "venue": {
+        "en": "Japanese Association of Forensic Science, 31st Annual Meeting, D-35",
+        "ja": "日本法科学技術学会第31回学術集会, D-35"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-15",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "松本 昌亮, 藤村 拓弥, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "異常スコア分散最小化に基づくバイアス調整を用いたドメイン汎化型識別的異常音検知"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 3-Q-6, pp. 309-312",
+        "ja": "日本音響学会春季研究発表会講演論文集, 3-Q-6, pp. 309-312"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-17",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "Wen-Chin Huang, Erica Cooper, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "ja": "自動音声品質評価モデルにおけるマルチデータセット学習の調査"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 2-5-9, pp. 973-974",
+        "ja": "日本音響学会春季研究発表会講演論文集, 2-5-9, pp. 973-974"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-19",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "古田 京平, Wen-Chin Huang, 安田 裕介, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "知識蒸留による因果的な音声潜在特徴抽出と音声変換への適用"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 3-5-5, pp. 1009-1010",
+        "ja": "日本音響学会春季研究発表会講演論文集, 3-5-5, pp. 1009-1010"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2025-conference-24",
+      "type": "domestic",
+      "date": "2026-03",
+      "authors": "Minseok Kim, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "ピアノ楽曲の「ジャズらしさ」の知覚評価データ収集と潜在因子の分析"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 1-7-4, pp. 1219-1220",
+        "ja": "日本音響学会春季研究発表会講演論文集, 1-7-4, pp. 1219-1220"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2025.html"
+    },
+    {
+      "id": "domestic-fy2024-workshop-02",
+      "type": "domestic",
+      "date": "2024-12",
+      "authors": "中田 優翔, 吉岡 大貴, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "話し言葉音声合成のためのテキスト発話スタイル変換の改良"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2024-SLP-154, No. 6, pp. 1-6",
+        "ja": "情報処理研報, Vol. 2024-SLP-154, No. 6, pp. 1-6"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-workshop-03",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "今村 剛大, 橋爪 優果, HUANG Wen-Chin, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "個別楽器音に基づく知覚的楽曲間類似度表現学習"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2025-MUS-142, No. 7, pp. 1-9",
+        "ja": "情報処理研報, Vol. 2025-MUS-142, No. 7, pp. 1-9"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-workshop-04",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "澤田 桂都, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "大局的構造生成のための小節特徴量系列モデリングに基づく階層的自動作曲"
+      },
+      "venue": {
+        "en": "IPSJ SIG Tech. Rep., Vol. 2025-MUS-142, No. 49, pp. 1-7",
+        "ja": "情報処理研報, Vol. 2025-MUS-142, No. 49, pp. 1-7"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-03",
+      "type": "domestic",
+      "date": "2024-09",
+      "authors": "Wen-Chin Huang, Yi-Chiao Wu, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "ja": "話者匿名化したデータを用いる多話者テキスト音声合成"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 1-6-4, pp. 1071-1074",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 1-6-4, pp. 1071-1074"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-07",
+      "type": "domestic",
+      "date": "2024-09",
+      "authors": "小林 和弘, 荻田 健一, 丹羽 希碩, Lester Violeta, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "模擬電気喉頭音声コーパス"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 2-Q-28, pp. 1221-1222",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 2-Q-28, pp. 1221-1222"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-13",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "Wen-Chin Huang, Erica Cooper, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "ja": "MOS-Bench: 音声品質評価モデルの汎化能力に着目したベンチマーク"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 3-2-1, pp. 959-960",
+        "ja": "日本音響学会春季研究発表会講演論文集, 3-2-1, pp. 959-960"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-15",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "荻田 健一, 米山 怜於, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "VAE-SiFiGAN: 変分自己符号化表現に基づくSiFiGAN"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 1-R-30, pp. 1073-1074",
+        "ja": "日本音響学会春季研究発表会講演論文集, 1-R-30, pp. 1073-1074"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-19",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "西澤 佳飛, 山本 龍一, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "歌声合成を用いた斉唱の自然性に関する要因調査"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 3-P-31, pp. 1171-1172",
+        "ja": "日本音響学会春季研究発表会講演論文集, 3-P-31, pp. 1171-1172"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2024-conference-20",
+      "type": "domestic",
+      "date": "2025-03",
+      "authors": "澤田 桂都, Wen-Chin Huang, 戸田 智基",
+      "first_author": false,
+      "title": {
+        "ja": "小節特徴量を活用した楽曲の大局的構造を反映した自動作曲"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 1-5-3, pp. 1201-1202",
+        "ja": "日本音響学会春季研究発表会講演論文集, 1-5-3, pp. 1201-1202"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2024.html"
+    },
+    {
+      "id": "domestic-fy2023-workshop-07",
+      "type": "domestic",
+      "date": "2023-10",
+      "authors": "L.P. Violeta, W.-C. Huang, D. Ma, R. Yamamoto, K. Kobayashi, T. Toda",
+      "first_author": false,
+      "title": {
+        "en": "Electrolaryngeal speech enhancement through strong linguistic encoding methods"
+      },
+      "venue": {
+        "en": "IEICE Tech. Rep., Vol. 123, No. 212, SP2023-33, pp. 33-38",
+        "ja": "信学技報, Vol. 123, No. 212, SP2023-33, pp. 33-38"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2023.html"
+    },
+    {
+      "id": "domestic-fy2023-conference-08",
+      "type": "domestic",
+      "date": "2024-03",
+      "authors": "HUANG Wen-Chin, 小林 和弘, 戸田 智基",
+      "first_author": true,
+      "title": {
+        "ja": "AAS-VC：非自己回帰型系列音声変換における時間対応付け学習の頑健性"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 1-2-11, pp. 789-792",
+        "ja": "日本音響学会春季研究発表会講演論文集, 1-2-11, pp. 789-792"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2023.html"
+    },
+    {
+      "id": "domestic-fy2023-regional-09",
+      "type": "domestic",
+      "date": "2023-09",
+      "authors": "W.-C. Huang",
+      "first_author": true,
+      "title": {
+        "ja": "正解なしアクセント音声変換手法の評価"
+      },
+      "venue": {
+        "en": "ASJ Tokai Branch 50th Anniversary, Poster 4, Aichi",
+        "ja": "日本音響学会東海支部50周年記念行事, ポスター 4, 愛知"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2023.html"
+    },
+    {
+      "id": "domestic-fy2022-conference-13",
+      "type": "domestic",
+      "date": "2022-09",
+      "authors": "L.P. Violeta, W.-C. Huang, T. Toda",
+      "first_author": false,
+      "title": {
+        "en": "A comparison of pretraining frameworks for improving pathological speech recognition"
+      },
+      "venue": {
+        "en": "ASJ Autumn Meeting Proceedings, 2-Q-25, pp. 1227-1228",
+        "ja": "日本音響学会秋季研究発表会講演論文集, 2-Q-25, pp. 1227-1228"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2022.html"
+    },
+    {
+      "id": "domestic-fy2018-conference-14",
+      "type": "domestic",
+      "date": "2019-03",
+      "authors": "W.-C. Huang, Y.-C. Wu, H.-T. Hwang, P.L. Tobing, T. Hayashi, K. Kobayashi, T. Toda, Y. Tsao, H.-M. Wang",
+      "first_author": true,
+      "title": {
+        "en": "Reducing mismatch of WaveNet vocoder for variational autoencoder based voice conversion"
+      },
+      "venue": {
+        "en": "ASJ Spring Meeting Proceedings, 3-5-14, pp. 1317-1318",
+        "ja": "日本音響学会春季研究発表会講演論文集, 3-5-14, pp. 1317-1318"
+      },
+      "url": "https://www.toda.is.i.nagoya-u.ac.jp/publications_FY2018.html"
+    },
+    {
+      "id": "ieee-sps-japan-young-author-award",
+      "type": "award",
+      "date": "2026-12",
+      "title": {
+        "en": "11th IEEE SPS Japan Young Author Best Paper Award",
+        "ja": "第11回 IEEE SPS Japan Young Author Best Paper Award"
+      },
+      "publication_id": "11488533",
+      "url": "https://www.ieee-jp.org/section/tokyo/chapter/SP-01/sp.htm"
+    }
+  ]
+}
