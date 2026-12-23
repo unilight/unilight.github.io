@@ -115,8 +115,14 @@
   padding: 0.8rem 0.35rem;
   scroll-margin-top: 5rem;
 }
-.publication-timeline .record:target {
+.publication-timeline :is(.record, .organizing-event):target {
   background: var(--tint);
+}
+.publication-timeline .organizing-event {
+  margin-top: 0.65rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 5rem;
 }
 .publication-timeline .record-date {
   color: var(--muted);
@@ -314,6 +320,47 @@
 }
 .publication-timeline .row-legend .row-key-co-investigator {
   background: var(--funding-co-investigator);
+}
+.publication-timeline [data-period-group="organizing"] {
+  --row-color: var(--sracc-funding-color);
+  --sracc-period-row-pitch: 2.75rem;
+  --sracc-period-line-bottom: 19px;
+  --sracc-period-label-bottom: 26px;
+  border-block-start: 1px solid var(--border);
+}
+.publication-timeline [data-period-group="organizing"] h3 {
+  color: var(--row-color);
+}
+.publication-timeline .river-figure [data-period-group="organizing"] .river-grant {
+  --_sracc-period-line-color: var(--row-color);
+}
+.publication-timeline .row-legend .row-key-organizing-event {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+}
+.publication-timeline [data-period-group="organizing"] .river-grant-label {
+  position: absolute;
+  inset: auto auto var(--sracc-period-label-bottom) 50%;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  transform: translateX(-50%);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.publication-timeline [data-period-group="organizing"] .river-grant.unknown-end {
+  width: 24px;
+  margin-inline-start: -12px;
+}
+.publication-timeline [data-period-group="organizing"] .unknown-end .river-grant-label {
+  inset-block-end: 0;
+}
+.publication-timeline [data-period-group="organizing"] .river-grant.unknown-end::after {
+  inset: auto 8px calc(var(--sracc-period-line-bottom) + var(--sracc-period-line-height) / 2 - 4px);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
 }
 .publication-timeline .river-output-tracks [data-output-track="domestic"] {
   --row-color: #655389;

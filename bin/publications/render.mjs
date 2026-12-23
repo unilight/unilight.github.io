@@ -18,7 +18,7 @@ const [extra, chartCss, customCss, browser, client] = await Promise.all([
 ]);
 const papers = [...JSON.parse(readFileSync(0, "utf8")), ...extra.papers];
 const input = extra.records;
-const sectionKeys = ["journal", "conference", "domestic", "presentation", "grant", "award", "education", "career"];
+const sectionKeys = ["journal", "conference", "domestic", "presentation", "organizing", "award", "grant", "education", "career"];
 const firstYear = 2018;
 const firstMonth = String(firstYear) + "-01";
 const text = {
@@ -26,16 +26,16 @@ const text = {
     title: "Publications",
     chartLabel: "Research output by year",
     archive: "Original publication list",
-    sections: [
-      "Journal articles",
-      "International conference papers",
-      "Japanese domestic conference",
-      "Invited talks, tutorials, guest lectures",
-      "Funding",
-      "Awards",
-      "Education",
-      "Appointments",
-    ],
+    sections: {
+      journal: "Journal articles",
+      conference: "International conference papers",
+      domestic: "Japanese domestic conference",
+      presentation: "Invited talks, tutorials, guest lectures",
+      grant: "Funding",
+      award: "Awards",
+      education: "Education",
+      career: "Appointments",
+    },
     kinds: {
       journal: "Journal articles",
       conference: "Conference papers",
@@ -45,9 +45,21 @@ const text = {
     more: "Paper or citation",
     related: "Related record",
     paper: "Paper",
+    website: "Website",
+    eventWebsite: "Event website",
     education: "Education",
     funding: "Funding",
     career: "Career",
+    organizing: "Organizing roles",
+    challengeSpan: "Challenge period",
+    organizingEvent: "Session, workshop or committee role",
+    organizingRoles: {
+      organizer: "Organizing Committee",
+      challengeSession: "Challenge session organizing committee",
+      specialSession: "Special session organizing committee",
+      workshop: "Workshop co-chair",
+      committee: "Special Session Co-Chair",
+    },
     first: "First author",
     other: "Co-author",
     principal: "PI",
@@ -66,14 +78,35 @@ const text = {
     title: "研究業績",
     chartLabel: "年度別の研究業績",
     archive: "従来の論文一覧",
-    sections: ["学術誌論文", "国際会議論文", "国内会議・研究会", "招待講演・チュートリアル・ゲスト講義", "研究費", "受賞", "学歴", "職歴"],
+    sections: {
+      journal: "学術誌論文",
+      conference: "国際会議論文",
+      domestic: "国内会議・研究会",
+      presentation: "招待講演・チュートリアル・ゲスト講義",
+      grant: "研究費",
+      award: "受賞",
+      education: "学歴",
+      career: "職歴",
+    },
     kinds: { journal: "学術誌論文", conference: "国際会議論文", domestic: "国内会議・研究会", presentation: "招待講演・チュートリアル・ゲスト講義" },
     more: "論文・書誌情報",
     related: "関連項目",
     paper: "論文",
+    website: "ウェブサイト",
+    eventWebsite: "開催情報",
     education: "学歴",
     funding: "研究費",
     career: "職歴",
+    organizing: "学術活動",
+    challengeSpan: "チャレンジ期間",
+    organizingEvent: "セッション・ワークショップ・委員",
+    organizingRoles: {
+      organizer: "運営委員",
+      challengeSession: "チャレンジセッション運営委員",
+      specialSession: "特別セッション運営委員",
+      workshop: "ワークショップ共同委員長",
+      committee: "特別セッション共同委員長",
+    },
     first: "筆頭著者",
     other: "共著",
     principal: "代表",
@@ -240,6 +273,86 @@ function placeFundingGifts(chart) {
   }
 }
 
+function renderOrganizingRecord(record, lang) {
+  const strings = text[lang];
+  const role = strings.organizingRoles[record.date ? "committee" : "organizer"];
+  const anchor = (id) => `data-anchor="${escape(id)}"${lang === "en" ? ' id="' + escape(id) + '"' : ""}`;
+  const link = (url, label) => `<a class="record-link" href="${escape(url)}">${escape(label)}</a>`;
+  const event = record.event;
+  return `<article class="record" ${anchor(record.id)}>
+    <span class="record-date">${escape(dateLabel(record, lang))}</span>
+    <div>
+      <h3 lang="en">${escape(record.title)}</h3>
+      <p>${escape(role)}</p>
+      ${link(record.url, strings.website)}${record.paper_url ? "\n      " + link(record.paper_url, strings.paper) : ""}${
+        event
+          ? `
+      <div class="organizing-event" ${anchor(record.id + "-event")}>
+        <p><span class="record-date">${escape(event.date)}</span> · <strong lang="en">${escape(event.venue)}</strong></p>
+        <p>${escape(strings.organizingRoles[event.kind])}</p>
+        ${link(event.url, strings.eventWebsite)}
+      </div>`
+          : ""
+      }
+    </div>
+  </article>`;
+}
+
+function organizingPeriods(strings) {
+  return extra.organizing.flatMap((record) => {
+    const item = {
+      id: record.id,
+      activityId: record.id,
+      label: record.title,
+      shortLabel: record.short_label,
+      startDate: record.start_date ?? record.date,
+      endDate: record.end_date,
+      roleLabel: strings.organizingRoles[record.date ? "committee" : "organizer"],
+      href: "#" + record.id,
+    };
+    if (!record.event) return [item];
+    const { kind, venue, date } = record.event;
+    const eventId = record.id + "-event";
+    return [
+      item,
+      {
+        ...item,
+        id: eventId,
+        label: kind === "workshop" ? venue : record.title + " · " + venue,
+        startDate: date,
+        endDate: undefined,
+        roleLabel: strings.organizingRoles[kind],
+        href: "#" + eventId,
+      },
+    ];
+  });
+}
+
+function placeOrganizingPeriods(chart) {
+  const group = chart.periodGroups.find(({ id }) => id === "organizing");
+  const datePosition = (value, end = false) => {
+    const [year, month, day] = value.split("-").map(Number);
+    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    const fraction = day ? (day - 1 + Number(end)) / daysInMonth : 0.5;
+    return year + (month - 1 + fraction) / 12;
+  };
+  const labelHalfWidth = 34 / chart.layout.yearWidth;
+  const activityBounds = new Map();
+  for (const item of group.items) {
+    item.start = datePosition(item.startDate);
+    item.end = item.endDate ? datePosition(item.endDate, true) : null;
+    const end = item.end ?? item.start;
+    const center = (item.start + end) / 2;
+    const bounds = activityBounds.get(item.activityId) ?? { id: item.activityId, start: Infinity, end: -Infinity };
+    bounds.start = Math.min(bounds.start, item.start, center - labelHalfWidth);
+    bounds.end = Math.max(bounds.end, end, center + labelHalfWidth);
+    activityBounds.set(item.activityId, bounds);
+  }
+  placePeriods(group.items, chart.firstYear, chart.lastYear);
+  group.laneCount = placePeriods([...activityBounds.values()], chart.firstYear, chart.lastYear);
+  for (const item of group.items) item.lane = activityBounds.get(item.activityId).lane;
+}
+
 function outputBounds(figure) {
   const start = figure.indexOf('<div class="river-output">');
   const end = figure.indexOf('<div class="river-funding">', start);
@@ -261,9 +374,21 @@ function addRowLegend(markup, label, items) {
 function renderTrackFigure(chart, options, strings) {
   const figure = renderChart(chart, options);
   const [start, end] = outputBounds(figure);
-  const tracks = [...chart.rows.map((row) => ({ id: row.id, label: row.label })), { id: "awards", label: strings.awards }];
+  const organizingStart = figure.indexOf('<div class="river-funding" data-period-group="organizing"', end);
+  const organizingEnd = figure.indexOf('<div class="river-funding" data-period-group="education"', organizingStart);
+  assert(organizingStart >= end && organizingEnd > organizingStart, "Missing chart period groups");
+  const organizingTrack = addRowLegend(figure.slice(organizingStart, organizingEnd), strings.organizing, [
+    ["challenge", strings.challengeSpan],
+    ["organizing-event", strings.organizingEvent],
+  ]);
+  const tracks = [
+    ...chart.rows.map((row) => ({ id: row.id, label: row.label })),
+    { id: "organizing", label: strings.organizing },
+    { id: "awards", label: strings.awards },
+  ];
   const output = tracks
     .map(({ id, label }) => {
+      if (id === "organizing") return organizingTrack;
       const awards = id === "awards";
       const track = renderChart(
         {
@@ -292,7 +417,7 @@ function renderTrackFigure(chart, options, strings) {
   const legendStart = figure.indexOf('<div class="river-legend">');
   const plotStart = figure.indexOf('<div class="river-plot">', legendStart);
   assert(legendStart >= 0 && plotStart > legendStart);
-  let tail = figure.slice(end);
+  let tail = figure.slice(end, organizingStart) + figure.slice(organizingEnd);
   tail = addRowLegend(tail, strings.funding, [
     ["principal", strings.principal],
     ["co-investigator", strings.coInvestigator],
@@ -308,6 +433,7 @@ function renderTrackFigure(chart, options, strings) {
 function panel(lang) {
   const strings = text[lang];
   const grants = itemsOf("grant");
+  const organizing = organizingPeriods(strings);
   const starts = (record) => ({
     id: record.id,
     label: localized(record.label, lang) ?? displayTitle(record, lang),
@@ -350,14 +476,21 @@ function panel(lang) {
       roleLabel: localized(record.venue, lang),
     })),
     career: itemsOf("career").map(starts),
-    periodGroups: [{ id: "education", label: strings.education, color: "#685480", items: itemsOf("education").map(starts) }],
+    periodGroups: [
+      { id: "organizing", label: strings.organizing, color: "#8a5179", items: organizing },
+      { id: "education", label: strings.education, color: "#685480", items: itemsOf("education").map(starts) },
+    ],
     categories: [
       { id: "journal", label: strings.kinds.journal, color: "#315b92" },
       { id: "conference", label: strings.kinds.conference, color: "#24765f" },
       { id: "domestic", label: strings.kinds.domestic, color: "#655389" },
       { id: "presentation", label: strings.kinds.presentation, color: "#a54c36", totalOnly: true },
     ],
-    lastYear: Math.max(...papers.map((paper) => paper.year), ...input.map((record) => Number((record.date ?? record.start_date).slice(0, 4)))),
+    lastYear: Math.max(
+      ...papers.map((paper) => paper.year),
+      ...input.map((record) => Number((record.date ?? record.start_date).slice(0, 4))),
+      ...organizing.map((item) => Number((item.endDate ?? item.startDate).slice(0, 4)))
+    ),
     awardColor: "#a87108",
     layout: { yearWidth: 72, barHeight: 8, barPitch: 11, otherBarHeight: 6, otherBarPitch: 9 },
   });
@@ -365,6 +498,7 @@ function panel(lang) {
     if (period.originalStartDate) period.startDate = period.originalStartDate;
   }
   placeFundingGifts(chart);
+  placeOrganizingPeriods(chart);
   const options = {
     labels: { ...(lang === "ja" ? japaneseLabels : {}), label: strings.chartLabel, funding: strings.funding, career: strings.career },
     idPrefix: lang,
@@ -381,14 +515,21 @@ function panel(lang) {
   const annualCounts = rendered.match(/<details class="river-notes">[\s\S]*?<\/details>/)?.[0];
   assert(annualCounts, "Missing annual counts");
   const figure = rendered.replace(annualCounts, "");
+  const sectionLabels = { ...strings.sections, organizing: strings.organizing };
   const sections = sectionKeys
-    .map((key, index) => {
+    .map((key) => {
       const id = "section-" + key;
       const isBibliographySection = key === "journal" || key === "conference";
       const hasPaperFilter = isBibliographySection || key === "domestic";
-      const entries = isBibliographySection ? papers.filter((paper) => paper.kind === key).sort(order) : itemsOf(key);
+      const entries =
+        key === "organizing"
+          ? [...extra.organizing].sort(order)
+          : isBibliographySection
+            ? papers.filter((paper) => paper.kind === key).sort(order)
+            : itemsOf(key);
+      const renderEntry = key === "organizing" ? renderOrganizingRecord : renderRecord;
       return `<details class="record-section" data-list-section data-anchor="${id}"${lang === "en" ? ' id="' + id + '"' : ""}>
-      <summary><h2>${strings.sections[index]} <small${hasPaperFilter ? " data-paper-count" : ""}>${entries.length}</small></h2></summary>${entries.map((entry) => renderRecord(entry, lang)).join("\n")}
+      <summary><h2>${sectionLabels[key]} <small${hasPaperFilter ? " data-paper-count" : ""}>${entries.length}</small></h2></summary>${entries.map((entry) => renderEntry(entry, lang)).join("\n")}
     </details>`;
     })
     .join("\n");
@@ -398,7 +539,7 @@ function panel(lang) {
     </section>
     <div class="annual-counts">${annualCounts}</div>
     <nav class="index-nav" aria-label="${strings.browse}">
-      ${sectionKeys.map((key, index) => '<a href="#section-' + key + '">' + strings.sections[index] + "</a>").join("\n")}
+      ${sectionKeys.map((key) => '<a href="#section-' + key + '">' + sectionLabels[key] + "</a>").join("\n")}
     </nav>
     <div class="paper-controls" data-anchor="section-papers"${lang === "en" ? ' id="section-papers"' : ""}>
       <button type="button" class="paper-filter" data-paper-filter aria-pressed="false" hidden>${strings.filter}</button>

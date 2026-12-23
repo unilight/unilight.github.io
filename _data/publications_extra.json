@@ -1597,5 +1597,122 @@
       "publication_id": "11488533",
       "url": "https://www.ieee-jp.org/section/tokyo/chapter/SP-01/sp.htm"
     }
+  ],
+  "organizing": [
+    {
+      "id": "vmc-2026",
+      "title": "The VoiceMOS Challenge 2026",
+      "short_label": "VMC'26",
+      "start_date": "2026-05-20",
+      "end_date": "2026-08-31",
+      "url": "https://sites.google.com/view/voicemos-challenge/voicemos-challenge-2026",
+      "paper_url": "https://arxiv.org/abs/2609.13792"
+    },
+    {
+      "id": "iscslp-2026",
+      "title": "The 15th International Symposium on Chinese Spoken Language Processing (ISCSLP) 2026",
+      "short_label": "ISCSLP'26",
+      "date": "2026-11-14",
+      "url": "https://iscslp.org/2026/committees"
+    },
+    {
+      "id": "svcc-2025",
+      "title": "The Singing Voice Conversion Challenge 2025",
+      "short_label": "SVCC'25",
+      "start_date": "2025-04-28",
+      "end_date": "2025-08-25",
+      "url": "https://vc-challenge.org/",
+      "paper_url": "https://arxiv.org/abs/2509.15629v1"
+    },
+    {
+      "id": "amc-2025",
+      "title": "The AudioMOS Challenge 2025",
+      "short_label": "AMC'25",
+      "start_date": "2025-04-09",
+      "end_date": "2025-06-16",
+      "url": "https://sites.google.com/view/voicemos-challenge/past-challenges/audiomos-challenge-2025",
+      "event": {
+        "kind": "challengeSession",
+        "venue": "ASRU 2025",
+        "date": "2025-12-09",
+        "url": "https://2025.ieeeasru.org/program/technical-program-schedule/"
+      },
+      "paper_url": "https://arxiv.org/abs/2509.01336"
+    },
+    {
+      "id": "vmc-2024",
+      "title": "The VoiceMOS Challenge 2024",
+      "short_label": "VMC'24",
+      "start_date": "2024-04-11",
+      "end_date": "2024-06-13",
+      "url": "https://sites.google.com/view/voicemos-challenge/past-challenges/voicemos-challenge-2024",
+      "event": {
+        "kind": "specialSession",
+        "venue": "SLT 2024",
+        "date": "2024-12-03",
+        "url": "https://2024.ieeeslt.org/program/"
+      },
+      "paper_url": "https://arxiv.org/abs/2409.07001"
+    },
+    {
+      "id": "vmc-2023",
+      "title": "The VoiceMOS Challenge 2023",
+      "short_label": "VMC'23",
+      "start_date": "2023-04-28",
+      "end_date": "2023-06-23",
+      "url": "https://sites.google.com/view/voicemos-challenge/past-challenges/voicemos-challenge-2023",
+      "event": {
+        "kind": "specialSession",
+        "venue": "ASRU 2023",
+        "date": "2023-12-19",
+        "url": "https://asru2023.xlog.com.tw/motion.asp?menuid=49656&postid=697225&siteid=1007526"
+      },
+      "paper_url": "https://arxiv.org/abs/2310.02640"
+    },
+    {
+      "id": "svcc-2023",
+      "title": "The Singing Voice Conversion Challenge 2023",
+      "short_label": "SVCC'23",
+      "start_date": "2023-02-17",
+      "end_date": "2023-06-16",
+      "url": "https://vc-challenge.org/svcc2023/",
+      "event": {
+        "kind": "specialSession",
+        "venue": "ASRU 2023",
+        "date": "2023-12-19",
+        "url": "https://asru2023.xlog.com.tw/motion.asp?menuid=49656&postid=697225&siteid=1007526"
+      },
+      "paper_url": "https://arxiv.org/abs/2306.14422"
+    },
+    {
+      "id": "vmc-2022",
+      "title": "The VoiceMOS Challenge 2022",
+      "short_label": "VMC'22",
+      "start_date": "2021-12-05",
+      "end_date": "2022-03-07",
+      "url": "https://voicemos-challenge-2022.github.io/",
+      "event": {
+        "kind": "specialSession",
+        "venue": "INTERSPEECH 2022",
+        "date": "2022-09-22",
+        "url": "https://www.interspeech2022.org/program/"
+      },
+      "paper_url": "https://arxiv.org/abs/2203.11389"
+    },
+    {
+      "id": "vcc-2020",
+      "title": "Voice Conversion Challenge 2020",
+      "short_label": "VCC'20",
+      "start_date": "2020-03-09",
+      "end_date": "2020-08-25",
+      "url": "https://vc-challenge.org/vcc2020/",
+      "event": {
+        "kind": "workshop",
+        "venue": "Joint Workshop for the Blizzard Challenge and Voice Conversion Challenge 2020",
+        "date": "2020-10-30",
+        "url": "https://www.isca-archive.org/vccbc_2020/index.html"
+      },
+      "paper_url": "https://arxiv.org/abs/2008.12527"
+    }
   ]
 }
